@@ -1,0 +1,182 @@
+/* استدعاء خط "تجوال" الحديث من جوجل */
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap');
+
+body {
+    font-family: 'Tajawal', sans-serif;
+    background-color: #f4f7f6;
+    margin: 0;
+    padding: 0;
+    color: #2c3e50;
+}
+
+/* 🌟 شريط التنقل (النفيقيشن) بتدرج لوني غروبي نابض بالحياة */
+.navbar {
+    background: linear-gradient(45deg, #fc9b87, #824862);
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(221, 36, 118, 0.4);
+}
+
+.nav-right, .nav-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+    padding: 8px 12px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.navbar a:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+}
+
+.welcome-text {
+    font-weight: bold;
+    color: #ffeaa7;
+    background: rgba(0,0,0,0.2);
+    padding: 5px 15px;
+    border-radius: 20px;
+}
+
+/* 🌟 تصميم الأزرار الحديثة (كبسولات ملونة) */
+.btn {
+    padding: 10px 20px;
+    border-radius: 25px;
+    border: none;
+    color: white !important;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.3s;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+}
+
+/* تدرجات ألوان الأزرار */
+.btn-green { background: linear-gradient(45deg, #11998e, #38ef7d); }
+.btn-red { background: linear-gradient(45deg, #cb2d3e, #ef473f); }
+.btn-blue { background: linear-gradient(45deg, #4facfe, #00f2fe); }
+.btn-grey { background: linear-gradient(45deg, #767178, #2f2f33); }
+.btn-purple { background: linear-gradient(45deg, #b224ef, #7579ff); }
+
+/* 🌟 الحاوية الأساسية للصفحات */
+.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 15px;
+}
+
+/* 🌟 تصميم الجداول بشكل أنيق */
+.modern-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.modern-table th {
+    background: #41586f ;
+    color: white;
+    padding: 15px;
+    text-align: right;
+}
+
+.modern-table td {
+    padding: 15px;
+    border-bottom: 1px solid #f1f2f6;
+    color: #34495e;
+}
+
+.modern-table tr:hover {
+    background-color: #f9faff;
+}
+
+/* روابط التعديل والحذف في الجدول */
+.text-link { font-weight: bold; text-decoration: none; transition: 0.2s; }
+.text-link:hover { text-decoration: underline; }
+.blue-text { color: #3498db; }
+.red-text { color: #e74c3c; }
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #95a5a6;
+    margin-top: 40px;
+}
+
+
+/* تصميم حقول الإدخال في النماذج (Forms) */
+input[type="text"], input[type="number"], input[type="email"], select {
+    width: 100%;
+    padding: 10px 15px;
+    margin: 8px 0;
+    display: inline-block;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-family: 'Tajawal', sans-serif;
+    transition: 0.3s;
+}
+
+input[type="text"]:focus, input[type="number"]:focus, select:focus {
+    border-color: #3498db;
+    outline: none;
+    box-shadow: 0 0 5px rgba(52, 152, 219, 0.3);
+}
+
+/* تصميم حقول الإدخال في النماذج (Forms) - تم إضافة كلمة المرور */
+input[type="text"], input[type="password"], input[type="number"], input[type="email"], select {
+    width: 100%;
+    padding: 10px 15px;
+    margin: 8px 0;
+    display: inline-block;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-family: 'Tajawal', sans-serif;
+    transition: 0.3s;
+}
+
+/* تأثير التحديد (Focus) عند النقر على المربع */
+input[type="text"]:focus, input[type="password"]:focus, input[type="number"]:focus, input[type="email"]:focus, select:focus {
+    border-color: #3498db;
+    outline: none;
+    box-shadow: 0 0 5px rgba(52, 152, 219, 0.3);
+}
+
+/* 🌟 تحسين شكل النصوص المساعدة (شروط كلمة المرور باللغة الإنجليزية) 🌟 */
+.helptext, form ul {
+    font-size: 13px;
+    color: #7f8c8d;
+    text-align: left;
+    direction: ltr; /* لعرض الشروط الإنجليزية بشكل صحيح من اليسار لليمين */
+    display: block;
+    margin-bottom: 15px;
+}

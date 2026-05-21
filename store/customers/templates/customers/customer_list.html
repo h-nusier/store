@@ -1,0 +1,32 @@
+{% extends 'customers/base.html' %}
+
+{% block content %}
+<div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+    <h2>قائمة العملاء المسجلين</h2>
+    <a href="{% url 'register_customer' %}" style="background-color: #27ae60; color: white; padding: 10px 15px; border-radius: 4px; text-decoration: none; font-weight: bold;">
+        + إضافة عميل جديد
+    </a>
+</div>
+
+<table border="1" style="width:100%; border-collapse: collapse; text-align: right;">
+    <tr style="background-color: #2c3e50; color: white;">
+        <th style="padding: 10px;">الاسم</th>
+        <th style="padding: 10px;">الايميل</th>
+        <th style="padding: 10px;">الاجراءات</th>
+    </tr>
+    {% for customer in customers %}
+    <tr>
+        <td style="padding: 10px;">{{ customer.first_name }} {{ customer.last_name }}</td>
+        <td style="padding: 10px;">{{ customer.email }}</td>
+        <td style="padding: 10px;">
+            <a href="{% url 'customer_update' customer.id %}">تعديل</a> | 
+            <a href="{% url 'customer_delete' customer.id %}" style="color: red;">حذف</a>
+        </td>
+    </tr>
+    {% empty %}
+    <tr>
+        <td colspan="3" style="text-align: center; padding: 20px;">No customers found.</td>
+    </tr>
+    {% endfor %}
+</table>
+{% endblock %}
